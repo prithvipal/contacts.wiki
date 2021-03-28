@@ -10,3 +10,4 @@
 ### CRUD API
 ### Authentications and Authorization
 ### Swagger
+### Dockerize app
